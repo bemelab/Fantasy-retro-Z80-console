@@ -2,6 +2,8 @@
 
 A browser-based Z80 fantasy console with its own programming language (**ZL**), a compiler that produces real Z80 machine code, and emulated display and sound chips. Everything is one self-contained file: `index.html`.
 
+<img src="docs/images/console.png" alt="The console page running the alien attack game" width="420">
+
 ## Run it
 
 Open `index.html` in any modern browser, or turn on GitHub Pages (Settings > Pages > Deploy from a branch > `main` / root) and open the page it gives you.
@@ -26,6 +28,8 @@ Press **Run** once so the browser allows sound.
 ## Examples
 
 Pick one from the example list: alien attack game, Neon Rain (AY music), chip showcase (TMS9918A + AY), bouncing balls with 2D arrays, Game of Life, CRTC text scrolling, and more.
+
+![Four example programs: alien attack, sprites and hex display, TMS9918A chip showcase, MC6847 text and semigraphics](docs/images/examples.png)
 
 ## ZL at a glance
 
